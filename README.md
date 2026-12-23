@@ -40,6 +40,17 @@ The program refuses to deliver a message that breaks the one-line or
 character rules, then writes the output file and reports how many
 characters the mug spent on its complaint.
 
+## How the line is built
+
+The message opens with the time, because a text that starts with
+"It's 3 PM" already feels like an interruption. Then the mug states
+its condition in the plainest terms it has: a coffee ring and a
+grudge, one physical and one emotional, both completely accurate.
+The demand comes next, short and non-negotiable, and the sentence
+closes with the threat, which only works because the kettle is a
+believable gossip. Nineteen characters were left unspent; a mug
+that is truly furious does not use all of its allowance.
+
 ## Not to be confused with
 
 This is a separate competition from the earlier empty-mug bounty
