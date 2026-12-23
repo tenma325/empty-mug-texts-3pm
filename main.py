@@ -27,6 +27,11 @@ def measure(text: str) -> int:
     return len(text)
 
 
+def spare_characters(text: str, limit: int = MAX_CHARS) -> int:
+    """Return how many characters the mug chose not to spend."""
+    return limit - measure(text)
+
+
 def fits_the_limit(text: str, limit: int = MAX_CHARS) -> bool:
     """Check the message stays a single line inside the character cap."""
     return "\n" not in text and measure(text) <= limit
@@ -44,6 +49,7 @@ def main() -> None:
         raise SystemExit("entry breaks the one-line / 160-character rule")
     written = deliver_text()
     print(f"wrote {written} ({measure(ENTRY)} characters, one line)")
+    print(f"characters to spare: {spare_characters(ENTRY)}")
 
 
 if __name__ == "__main__":
